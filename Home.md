@@ -29,51 +29,55 @@ Below is the general workflow for the PARTIFLUX_CLM model project.
 - Create the CLM5 surface files for the test site
 - Using the crop tool '$CTSMROOT/tools/site_and_regional/subset_data'
 
-## Step 2. Create AD case
+## Step 2. AD case
+### 2.1 Create AD case
 - Create a new AD spinup case "${Site}_FLUX_AD" 
 - Using I2000Clm50BgcCruRs compset
 - go to '$CTSMROOT/cime/scripts/'
 - create_newcase
 
-## Step 3. Make AD changes
+### 2.2 Make AD changes
 - Make ./xml changes and edit user_nl_clm and user_nl_datm_streams
 - See detailed bash codes in [DE-Tha_AD_FLUXNET.sh](https://github.com/JPhoebe/PARTIFLUX_JieH/tree/main/Model_Project/DE-Tha_AD_FLUXNET.sh)
 
-## Step 4. Submit AD job
+### 2.3 Submit AD job
 - Submit the ${Site}_FLUX_AD job to Derecho to run the AD spin-up
 - Took ~3hrs for 200 years of AD spin-up
 
-## Step 5. Create FS case
+## Step 3. FS case
+### 3.1 Create FS case
 - Create a new final spinup case "${Site}_FLUX_FS" 
 - Using the same I2000Clm50BgcCruRs compset
 
-## Step 6. Make FS changes
+### 3.2 Make FS changes
 - Make ./xml changes and edit user_nl_clm and user_nl_datm_streams
 - See detailed bash codes in [DE-Tha_FN_FLUXNET.sh](https://github.com/JPhoebe/PARTIFLUX_JieH/tree/main/Model_Project/DE-Tha_FN_FLUXNET.sh)
 
-## Step 7. Submit FS job
+### 3.3 Submit FS job
 - Submit the ${Site}_FLUX_FS job to Derecho to run the final spin-up
 - Took ~2hrs for 100 years of regular spin-up
 
-## Step 8. Create transient case
+## Step 4. Transient case
+### 4.1 Create transient case
 - Create a new transient case "${Site}_FLUX_Transient" 
 - Using the same compset
 
-## Step 9. Make transient changes
+### 4.2 Make transient changes
 - Make ./xml changes and edit user_nl_clm and user_nl_datm_streams
 - See detailed bash codes in [DE-Tha_Transient_FLUXNET.sh](https://github.com/JPhoebe/PARTIFLUX_JieH/tree/main/Model_Project/DE-Tha_Transient_FLUXNET.sh)
   
-## Step 10. Submit transient job
+### 4.3 Submit transient job
 - Submit the ${Site}_FLUX_Transient job to Derecho to run the transient period
 - Took a few minutes
 
-## Step 11. Download model output
+## Step 5. Model output
+### 5.1 Download output
 - Download the output histfiles to your local computer
 - For example,
 	
 `scp -r ${User}@casper.hpc.ucar.edu:/glade/derecho/scratch/${User}/archive/$Site_FLUX_Transient/lnd/hist C:/Users/.../${Site}_FLUX_Transient`
    
-## Step 12. Concatenate nc files
+### 5.2 Concatenate files
 - Concatenate the many daily histfiles to one nc file
 - Load the nco module first, then
 
