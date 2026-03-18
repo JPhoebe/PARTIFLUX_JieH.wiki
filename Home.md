@@ -31,7 +31,7 @@ Below is the general workflow for the PARTIFLUX_CLM model project.
 - create_newcase
 
 ## Step 3. Make ./xml changes and edit user_nl_clm and user_nl_datm_streams
-- See detailed bash codes in [DE-Tha_AD_FLUXNET.sh](https://github.com/JPhoebe/PARTIFLUX_JieH/Model_Project/DE-Tha_AD_FLUXNET.sh)
+- See detailed bash codes in [DE-Tha_AD_FLUXNET.sh](https://github.com/JPhoebe/PARTIFLUX_JieH/tree/main/Model_Project/DE-Tha_AD_FLUXNET.sh)
 
 ## Step 4. Submit the ${Site}_FLUX_AD job to Derecho to run the AD spin-up
 - Took ~3hrs for 200 years of AD spin-up
@@ -40,7 +40,7 @@ Below is the general workflow for the PARTIFLUX_CLM model project.
 - Using the same I2000Clm50BgcCruRs compset
 
 ## Step 6. Make ./xml changes and edit user_nl_clm and user_nl_datm_streams
-- See detailed bash codes in [DE-Tha_FN_FLUXNET.sh](https://github.com/JPhoebe/PARTIFLUX_JieH/Model_Project/DE-Tha_FN_FLUXNET.sh)
+- See detailed bash codes in [DE-Tha_FN_FLUXNET.sh](https://github.com/JPhoebe/PARTIFLUX_JieH/tree/main/Model_Project/DE-Tha_FN_FLUXNET.sh)
 
 ## Step 7. Submit the ${Site}_FLUX_FS job to Derecho to run the final spin-up
 - Took ~2hrs for 100 years of regular spin-up
@@ -49,7 +49,7 @@ Below is the general workflow for the PARTIFLUX_CLM model project.
 - Using the same compset
 
 ## Step 9. Make ./xml changes and edit user_nl_clm and user_nl_datm_streams
-- See detailed bash codes in [DE-Tha_Transient_FLUXNET.sh](https://github.com/JPhoebe/PARTIFLUX_JieH/Model_Project/DE-Tha_Transient_FLUXNET.sh)
+- See detailed bash codes in [DE-Tha_Transient_FLUXNET.sh](https://github.com/JPhoebe/PARTIFLUX_JieH/tree/main/Model_Project/DE-Tha_Transient_FLUXNET.sh)
   
 ## Step 10. Submit the ${Site}_FLUX_Transient job to Derecho to run the transient period
 - Took a few minutes
