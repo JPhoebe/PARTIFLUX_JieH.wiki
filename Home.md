@@ -31,7 +31,7 @@ Below is the general workflow for the PARTIFLUX_CLM model project.
 - create_newcase
 
 ## Step 3. Make ./xml changes and edit user_nl_clm and user_nl_datm_streams
-- See detailed bash codes in [DE-Tha_AD_FLUXNET.sh](url)
+- See detailed bash codes in [DE-Tha_AD_FLUXNET.sh](Model_Project/DE-Tha_AD_FLUXNET.sh)
 
 ## Step 4. Submit the ${Site}_FLUX_AD job to Derecho to run the AD spin-up
 - Took ~3hrs for 200 years of AD spin-up
