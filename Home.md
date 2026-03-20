@@ -29,6 +29,11 @@ Below is the general workflow for the PARTIFLUX_CLM model project.
 - Create the CLM5 surface files for the test site
 - Using the crop tool '$CTSMROOT/tools/site_and_regional/subset_data'
 
+```
+./subset_data point \ --lat $Site_lat \ --lon $Site_lon \ --lon-type 180 \ --site $Site \ --create-surface \ --create-datm \ --datm-syr $Flux_start \ --datm-eyr $Flux_end \ --outdir /glade/work/$User/partiflux_DE-Tha/inputdata/surfdata \ # new path --overwrite
+
+```
+
 ## Step 2. AD case
 ### 2.1 Create AD case
 - Create a new AD spinup case "${Site}_FLUX_AD" 
