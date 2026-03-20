@@ -40,6 +40,7 @@ ${CASEROOT}/inputdata/atm/datm7/1x1pt_DE-Tha/
 - Using the crop tool '$CTSMROOT/tools/site_and_regional/subset_data'
 
 ```
+conda activate ctsm_pylib
 ./subset_data point \
    --lat $Site_lat \
    --lon $Site_lon \
