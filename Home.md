@@ -108,7 +108,7 @@ conda activate ctsm_pylib
 - Load the nco module first, then
 
 ```
-cd /glade/derecho/scratch/$USER/archive/DE-Tha_FLUX_Transient/lnd/hist
+cd /glade/derecho/scratch/$USER/archive/$Site_FLUX_Transient/lnd/hist
 module load nco
 for f in *.nc; do echo ${f%.h1a*}; done | sort | uniq | while read prefix; do ncrcat "$prefix".h1a.*.nc "$prefix".nc; done
 ```
