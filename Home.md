@@ -25,6 +25,16 @@ Below is the general workflow for the PARTIFLUX_CLM model project.
 
 `scp -r C:/Users/.../1x1pt_DE-Tha $User@casper.hpc.ucar.edu:/$CASEROOT/inputdata/atm/datm7/CLM1PT_data`
 
+Specifically, the file structure looks like:
+```
+${CASEROOT}/inputdata/atm/datm7/1x1pt_DE-Tha/
+    └── CLM1PT_data/
+        ├── 1996-01.nc
+        ├── 1996-02.nc
+        └── ... all other months ...
+```
+
+
 ## Step 1. Create Surfdata
 - Create the CLM5 surface files for the test site
 - Using the crop tool '$CTSMROOT/tools/site_and_regional/subset_data'
