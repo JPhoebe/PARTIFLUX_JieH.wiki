@@ -102,7 +102,14 @@ ${CASEROOT}/inputdata/atm/datm7/1x1pt_DE-Tha/
 `scp -r ${User}@casper.hpc.ucar.edu:/glade/derecho/scratch/${User}/archive/$Site_FLUX_Transient/lnd/hist C:/Users/.../${Site}_FLUX_Transient`
    
 ### 5.2 Concatenate files
+- Navigate to the directory with final output
 - Concatenate the many daily histfiles to one nc file
 - Load the nco module first, then
 
-`for f in *.nc; do echo ${f%.h1a*}; done | sort | uniq | while read prefix; do ncrcat "$prefix".h1a.*.nc "$prefix".nc; done`
+```
+cd /glade/derecho/scratch/$USER/archive/DE-Tha_FLUX_Transient/lnd/hist
+module load nco
+for f in *.nc; do echo ${f%.h1a*}; done | sort | uniq | while read prefix; do ncrcat "$prefix".h1a.*.nc "$prefix".nc; done
+```
+Then download the combined `nc` file and upload to our shared drive. 
+
