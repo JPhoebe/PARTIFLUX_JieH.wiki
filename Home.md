@@ -30,8 +30,17 @@ Below is the general workflow for the PARTIFLUX_CLM model project.
 - Using the crop tool '$CTSMROOT/tools/site_and_regional/subset_data'
 
 ```
-./subset_data point \ --lat $Site_lat \ --lon $Site_lon \ --lon-type 180 \ --site $Site \ --create-surface \ --create-datm \ --datm-syr $Flux_start \ --datm-eyr $Flux_end \ --outdir /glade/work/$User/partiflux_DE-Tha/inputdata/surfdata \ # new path --overwrite
-
+./subset_data point \
+   --lat $Site_lat \
+   --lon $Site_lon \
+   --lon-type 180 \
+   --site $Site \
+   --create-surface \
+   --create-datm \
+   --datm-syr $Flux_start \
+   --datm-eyr $Flux_end \
+   --outdir /glade/work/lyujie/partiflux_DE-Tha/inputdata/surfdata \ # new path
+   --overwrite
 ```
 
 ## Step 2. AD case
