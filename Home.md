@@ -39,7 +39,7 @@ Below is the general workflow for the PARTIFLUX_CLM model project.
    --create-datm \
    --datm-syr $Flux_start \
    --datm-eyr $Flux_end \
-   --outdir /glade/work/lyujie/partiflux_DE-Tha/inputdata/surfdata \ # new path
+   --outdir /glade/work/$User/partiflux_DE-Tha/inputdata/surfdata \ # new path
    --overwrite
 ```
 
