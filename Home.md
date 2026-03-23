@@ -23,7 +23,7 @@ Below is the general workflow for the PARTIFLUX_CLM model project.
 - Upload the FLUXNET forcing data to my Derecho
 - The forcing data is in monthly .nc files
 
-`scp -r C:/Users/.../1x1pt_DE-Tha $User@casper.hpc.ucar.edu:/$CASEROOT/inputdata/atm/datm7/CLM1PT_data`
+`scp -r C:/Users/.../CLM1PT_data $User@casper.hpc.ucar.edu:/$CASEROOT/inputdata/atm/datm7/1x1pt_DE-Tha/`
 
 Specifically, the file structure looks like:
 ```
